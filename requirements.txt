@@ -1,0 +1,14 @@
+numpy
+pandas
+matplotlib
+seaborn
+scikit-learn
+Pillow
+tqdm
+torch
+torchvision
+segmentation-models-pytorch
+albumentations
+opencv-python-headless
+wandb
+jupyter
