@@ -8,9 +8,11 @@ from PIL import Image
 from inference import load_model, predict, overlay, rle_encode, CLASSES, COLORS, H, W
 
 st.set_page_config(page_title='SurfaceGuard AI', page_icon='🛡️', layout='wide')
-st.title('SurfaceGuard AI')
-st.caption('Industrial steel surface defect segmentation | EfficientNet-B3 U-Net (Exp11)')
-st.markdown('Upload a grayscale steel strip image to identify and visualize four independent defect masks. This demonstration uses one trained model, not the full Ensemble V4.')
+st.title("SurfaceGuard AI")
+st.caption("Industrial steel surface defect segmentation")
+st.write(
+    "Upload a grayscale steel strip image to identify and visualize four independent defect masks."
+)
 MODEL_FILE = Path(__file__).resolve().parent / 'surfaceguard_b3.pt'
 MODEL_URL = "https://github.com/24f3001385/DL-GENAI-Surface-Anamoly-Detection/releases/download/v1.0/surfaceguard_b3.pt"
 
